@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/static/css/main.e97e03d6.css",
+    "main.js": "/static/js/main.a20842fd.js",
+    "static/media/frontdoc.jpg": "/static/media/frontdoc.0b820a4158d260bcbd76.jpg",
+    "static/media/extraimg.jpg": "/static/media/extraimg.9d66be0cfc233aed51d8.jpg",
+    "static/media/emergencyhero.jpg": "/static/media/emergencyhero.1e185f3fc3ec29de5c8b.jpg",
+    "static/media/hospitalhero.jpg": "/static/media/hospitalhero.6c84b78fd37e3699ab07.jpg",
+    "static/media/gminfo.jpg": "/static/media/gminfo.76af2f4c76ac1941517a.jpg",
+    "static/media/emergencyinfo.jpg": "/static/media/emergencyinfo.410b2435ac6cddbeecab.jpg",
+    "static/media/cardioinfo.png": "/static/media/cardioinfo.76663d6e578ef222d232.png",
+    "static/media/orthoheroo.png": "/static/media/orthoheroo.5cfeff526f58e9cf7798.png",
+    "static/media/genohero.png": "/static/media/genohero.ab9ec0c61a1bd3ce7c11.png",
+    "static/media/pediainfo.png": "/static/media/pediainfo.c821af28f44da642b311.png",
+    "static/media/cardiohero.png": "/static/media/cardiohero.975e9317516f826cb922.png",
+    "static/media/gynoinfo.jpg": "/static/media/gynoinfo.dd9d1c87de54b90415f7.jpg",
+    "static/media/orthoinfo.jpg": "/static/media/orthoinfo.bbac3d683193e5f39aa5.jpg",
+    "static/media/pediahero.jpg": "/static/media/pediahero.fe2e81baaa27c163a92f.jpg",
+    "static/media/logo.png": "/static/media/logo.c0a18c5f9194c9c32023.png",
+    "index.html": "/index.html",
+    "main.e97e03d6.css.map": "/static/css/main.e97e03d6.css.map",
+    "main.a20842fd.js.map": "/static/js/main.a20842fd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e97e03d6.css",
+    "static/js/main.a20842fd.js"
+  ]
+}
