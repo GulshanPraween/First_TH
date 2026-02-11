@@ -1,4 +1,5 @@
-import { FaBullseye, FaEye, FaHeart, FaUserMd, FaAmbulance, FaHospital } from "react-icons/fa";
+import { FaBullseye, FaEye, FaHeart, FaAmbulance, FaHospital } from "react-icons/fa";
+
 
 export default function About() {
   return (
